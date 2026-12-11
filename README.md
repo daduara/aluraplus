@@ -21,8 +21,8 @@ HTML, CSS
 ## Como rodar
 
 ```sh
-git clone https://github.com/daduara-estudos/alura-plus.git
-cd alura-plus
+git clone https://github.com/daduara-estudos/landing-page-streaming.git
+cd landing-page-streaming
 ```
 
 Abra o `index.html` no navegador. Não há build nem dependências.
